@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar Tempat Kunjungan</title>
+    <style>
+      /* Gaya Tampilan (CSS) */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #d66e0c;
+        display: flex;
+        justify-content: center;
+        padding-top: 50px;
+      }
+
+      .container {
+        background: rgb(252, 252, 252);
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-width: 500px;
+      }
+
+      h2 {
+        text-align: center;
+        color: #008000;
+        margin-bottom: 20px;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      li {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: #fafafa;
+        border-bottom: 1px solid #eee;
+        padding: 12px 0;
+        transition: all 0.2s;
+      }
+
+      li:hover {
+        background-color: #fafafa;
+      }
+
+      .item-info {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-grow: 1;
+      }
+
+      /* Checkbox kustom agar lebih besar */
+      input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        cursor: pointer;
+        accent-color: #28a745; /* Warna hijau saat diceklis */
+      }
+
+      .place-name {
+        font-size: 16px;
+        color: #008000;
+        cursor: pointer;
+      }
+
+      /* Efek coret saat diceklis */
+      input[type="checkbox"]:checked + .place-name {
+        text-decoration: line-through;
+        color: #888;
+      }
+
+      /* Tombol Link Maps */
+      .map-link {
+        text-decoration: none;
+        background-color: #4285f4; /* Warna Google Blue */
+        color: white;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: bold;
+        transition: background 0.3s;
+      }
+
+      .map-link:hover {
+        background-color: #3367d6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>📍 Daftar Tempat Kunjungan SOCA</h2>
+      <ul id="placeList">
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place1" />
+            <label for="place1" class="place-name"
+              >Panti Asuhan suka suka
+            </label>
+          </div>
+          <a
+            href="https://maps.app.goo.gl/SsJi5fkPLnthDirS7"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place2" />
+            <label for="place2" class="place-name"
+              >PSAA, Permata Harapan Cileunyi</label
+            >
+          </div>
+          <a
+            href="https://maps.app.goo.gl/L3iRwram4pRhLSPe9"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place2" />
+            <label for="place2" class="place-name"
+              >Panti Asuhan Riyadlul Jannah</label
+            >
+          </div>
+          <a
+            href="https://maps.app.goo.gl/fBWG9qaBEs7AKnGD9"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place2" />
+            <label for="place2" class="place-name"
+              >Panti Sosial Asuhan Anak Griya Yatim & Dhuafa al Falah
+              Rancaekek</label
+            >
+          </div>
+          <a
+            href="https://maps.app.goo.gl/JZWtPFR8sGW4h7vA7"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place2" />
+            <label for="place2" class="place-name"
+              >Panti Sosial Asuhan Anak Griya Yatim & Dhuafa al Falah
+              Rancaekek</label
+            >
+          </div>
+          <a
+            href="https://maps.app.goo.gl/moYoBNmXZkJ94aH77"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place2" />
+            <label for="place2" class="place-name">SLB BC MULTAHADA</label>
+          </div>
+          <a
+            href="https://maps.app.goo.gl/ZDTE94dMRPJmAUju5"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place2" />
+            <label for="place2" class="place-name">SLB Negeri Cileunyi</label>
+          </div>
+          <a
+            href="https://maps.app.goo.gl/qxcAEJvc4xRuNc828"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place2" />
+            <label for="place2" class="place-name">SLB BC Fadhilah</label>
+          </div>
+          <a
+            href="https://maps.app.goo.gl/Mss73vEwNDxwd3ag6"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place2" />
+            <label for="place2" class="place-name"
+              >PANTI JOMPO FAKKU RAQABAH KOTA BANDUNG</label
+            >
+          </div>
+          <a
+            href="https://maps.app.goo.gl/dSwSdronghHrhHjM8"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place2" />
+            <label for="place2" class="place-name"
+              >Panti Asuhan - PYI Yatim & Zakat Cab. Ujung Berung</label
+            >
+          </div>
+          <a
+            href="https://maps.app.goo.gl/z3MbKfoWuxRKJyPMA"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place2" />
+            <label for="place2" class="place-name">Mutiara Bani Sholihin</label>
+          </div>
+          <a
+            href="https://maps.app.goo.gl/f2rzaQcdM1PJtZx89"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+
+        <li>
+          <div class="item-info">
+            <input type="checkbox" id="place3" />
+            <label for="place3" class="place-name"
+              >Istana Yatim Daarul Adzkar</label
+            >
+          </div>
+          <a
+            href="https://maps.app.goo.gl/UMKaMEBpn13yERsy9"
+            target="_blank"
+            class="map-link"
+            >Buka Peta ↗</a
+          >
+        </li>
+      </ul>
+    </div>
+
+    <script>
+      // Script Sederhana untuk menyimpan status ceklis di Browser (LocalStorage)
+      // Agar saat di-refresh, ceklis tidak hilang.
+
+      const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+
+      // Saat halaman dimuat, cek status penyimpanan
+      checkboxes.forEach((box) => {
+        const savedState = localStorage.getItem(box.id);
+        if (savedState === "true") {
+          box.checked = true;
+        }
+
+        // Saat diklik, simpan status baru
+        box.addEventListener("change", function () {
+          localStorage.setItem(this.id, this.checked);
+        });
+      });
+    </script>
+  </body>
+</html>
